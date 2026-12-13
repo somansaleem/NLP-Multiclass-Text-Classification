@@ -1,0 +1,112 @@
+===== Naive Bayes =====
+              precision    recall  f1-score   support
+
+   brazilian      0.833     0.217     0.345        23
+     british      0.444     0.200     0.276        40
+cajun_creole      0.582     0.679     0.627        78
+     chinese      0.634     0.881     0.738       134
+    filipino      0.700     0.368     0.483        38
+      french      0.399     0.429     0.413       133
+       greek      0.804     0.627     0.705        59
+      indian      0.776     0.894     0.831       151
+       irish      1.000     0.206     0.341        34
+     italian      0.732     0.851     0.787       395
+    jamaican      0.917     0.423     0.579        26
+    japanese      0.919     0.479     0.630        71
+      korean      0.875     0.500     0.636        42
+     mexican      0.915     0.895     0.905       324
+    moroccan      0.757     0.683     0.718        41
+     russian      1.000     0.080     0.148        25
+ southern_us      0.524     0.710     0.603       217
+     spanish      0.667     0.320     0.432        50
+        thai      0.663     0.756     0.707        78
+  vietnamese      0.714     0.244     0.364        41
+
+    accuracy                          0.698      2000
+   macro avg      0.743     0.522     0.563      2000
+weighted avg      0.721     0.698     0.682      2000
+
+===== Logistic Regression =====
+              precision    recall  f1-score   support
+
+   brazilian      0.818     0.391     0.529        23
+     british      0.355     0.275     0.310        40
+cajun_creole      0.758     0.641     0.694        78
+     chinese      0.693     0.843     0.761       134
+    filipino      0.593     0.421     0.492        38
+      french      0.493     0.519     0.505       133
+       greek      0.691     0.644     0.667        59
+      indian      0.806     0.881     0.842       151
+       irish      0.556     0.441     0.492        34
+     italian      0.766     0.868     0.814       395
+    jamaican      0.737     0.538     0.622        26
+    japanese      0.851     0.563     0.678        71
+      korean      0.781     0.595     0.676        42
+     mexican      0.918     0.904     0.911       324
+    moroccan      0.765     0.634     0.693        41
+     russian      0.800     0.320     0.457        25
+ southern_us      0.656     0.783     0.714       217
+     spanish      0.614     0.540     0.574        50
+        thai      0.704     0.731     0.717        78
+  vietnamese      0.682     0.366     0.476        41
+
+    accuracy                          0.736      2000
+   macro avg      0.702     0.595     0.631      2000
+weighted avg      0.737     0.736     0.729      2000
+
+===== Linear SVM =====
+              precision    recall  f1-score   support
+
+   brazilian      0.769     0.435     0.556        23
+     british      0.433     0.325     0.371        40
+cajun_creole      0.711     0.692     0.701        78
+     chinese      0.709     0.873     0.783       134
+    filipino      0.607     0.447     0.515        38
+      french      0.511     0.541     0.526       133
+       greek      0.638     0.627     0.632        59
+      indian      0.786     0.874     0.828       151
+       irish      0.577     0.441     0.500        34
+     italian      0.774     0.861     0.815       395
+    jamaican      0.682     0.577     0.625        26
+    japanese      0.907     0.549     0.684        71
+      korean      0.771     0.643     0.701        42
+     mexican      0.913     0.904     0.909       324
+    moroccan      0.694     0.610     0.649        41
+     russian      0.625     0.400     0.488        25
+ southern_us      0.665     0.751     0.706       217
+     spanish      0.684     0.520     0.591        50
+        thai      0.705     0.705     0.705        78
+  vietnamese      0.727     0.390     0.508        41
+
+    accuracy                          0.738      2000
+   macro avg      0.694     0.608     0.640      2000
+weighted avg      0.738     0.738     0.732      2000
+
+===== Decision Tree =====
+              precision    recall  f1-score   support
+
+   brazilian      0.294     0.217     0.250        23
+     british      0.370     0.250     0.299        40
+cajun_creole      0.507     0.474     0.490        78
+     chinese      0.644     0.634     0.639       134
+    filipino      0.342     0.342     0.342        38
+      french      0.333     0.368     0.350       133
+       greek      0.560     0.475     0.514        59
+      indian      0.689     0.735     0.712       151
+       irish      0.200     0.176     0.188        34
+     italian      0.637     0.701     0.667       395
+    jamaican      0.292     0.269     0.280        26
+    japanese      0.416     0.451     0.432        71
+      korean      0.426     0.476     0.449        42
+     mexican      0.789     0.750     0.769       324
+    moroccan      0.419     0.317     0.361        41
+     russian      0.111     0.080     0.093        25
+ southern_us      0.469     0.493     0.481       217
+     spanish      0.224     0.220     0.222        50
+        thai      0.609     0.500     0.549        78
+  vietnamese      0.409     0.439     0.424        41
+
+    accuracy                          0.556      2000
+   macro avg      0.437     0.418     0.426      2000
+weighted avg      0.554     0.556     0.554      2000
+

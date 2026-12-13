@@ -1,0 +1,46 @@
+Raw shape: (39774, 3) | columns: ['id', 'cuisine', 'ingredients']
+Missing: {'id': 0, 'cuisine': 0, 'ingredients': 0} | duplicate ids: 0
+Removed empty text/label: 0
+Removed ambiguous (same text, different labels): 6
+Removed exact duplicates: 97
+Valid unique records: 39671
+Final dataset: (10000, 2) classes: 20
+              count  percent
+label                       
+italian        1975    19.75
+mexican        1620    16.20
+southern_us    1084    10.84
+indian          756     7.56
+chinese         672     6.72
+french          664     6.64
+cajun_creole    388     3.88
+thai            387     3.87
+japanese        357     3.57
+greek           295     2.95
+spanish         249     2.49
+korean          208     2.08
+vietnamese      207     2.07
+moroccan        206     2.06
+british         202     2.02
+filipino        190     1.90
+irish           168     1.68
+jamaican        132     1.32
+russian         123     1.23
+brazilian       117     1.17
+Words per recipe: {'count': 10000.0, 'mean': 20.57, 'std': 8.94, 'min': 1.0, '25%': 14.0, '50%': 20.0, '75%': 26.0, 'max': 77.0}
+Top words: [('pepper', 6476), ('salt', 6156), ('oil', 5926), ('garlic', 4806), ('ground', 4659), ('fresh', 4514), ('sauce', 3236), ('sugar', 3094), ('onions', 3036), ('cheese', 2990)]
+Train/test sizes: 8000 2000
+TF-IDF matrix: (8000, 13806)
+MultinomialNB best params: {'alpha': 0.05} cv macro-F1: 0.5410
+LogisticRegression best params: {'C': 20} cv macro-F1: 0.6180
+LinearSVC best params: {'C': 1.0} cv macro-F1: 0.6220
+DecisionTreeClassifier best params: {'max_depth': None, 'min_samples_leaf': 1} cv macro-F1: 0.3897
+
+              Model  Accuracy  Precision_macro  Recall_macro  F1_macro  Precision_weighted  Recall_weighted  F1_weighted
+        Naive Bayes    0.6975           0.7428        0.5221    0.5633              0.7205           0.6975       0.6823
+Logistic Regression    0.7360           0.7018        0.5950    0.6313              0.7371           0.7360       0.7291
+         Linear SVM    0.7380           0.6945        0.6083    0.6396              0.7380           0.7380       0.7320
+      Decision Tree    0.5565           0.4371        0.4185    0.4255              0.5541           0.5565       0.5539
+Best by macro-F1: Linear SVM
+Calibrated SVM re-evaluated: acc=0.7410 macroF1=0.6424
+Saved model.pkl and vectorizer.pkl; supports predict_proba: True

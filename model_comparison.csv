@@ -1,0 +1,5 @@
+Model,Accuracy,Precision_macro,Recall_macro,F1_macro,Precision_weighted,Recall_weighted,F1_weighted
+Naive Bayes,0.6975,0.7428,0.5221,0.5633,0.7205,0.6975,0.6823
+Logistic Regression,0.736,0.7018,0.595,0.6313,0.7371,0.736,0.7291
+Linear SVM,0.738,0.6945,0.6083,0.6396,0.738,0.738,0.732
+Decision Tree,0.5565,0.4371,0.4185,0.4255,0.5541,0.5565,0.5539

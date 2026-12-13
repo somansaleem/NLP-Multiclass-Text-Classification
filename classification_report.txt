@@ -1,0 +1,26 @@
+              precision    recall  f1-score   support
+
+   brazilian      0.769     0.435     0.556        23
+     british      0.480     0.300     0.369        40
+cajun_creole      0.750     0.692     0.720        78
+     chinese      0.734     0.843     0.785       134
+    filipino      0.562     0.474     0.514        38
+      french      0.490     0.541     0.514       133
+       greek      0.661     0.627     0.643        59
+      indian      0.798     0.887     0.840       151
+       irish      0.552     0.471     0.508        34
+     italian      0.772     0.866     0.816       395
+    jamaican      0.682     0.577     0.625        26
+    japanese      0.911     0.577     0.707        71
+      korean      0.737     0.667     0.700        42
+     mexican      0.921     0.904     0.913       324
+    moroccan      0.730     0.659     0.692        41
+     russian      0.529     0.360     0.429        25
+ southern_us      0.665     0.751     0.706       217
+     spanish      0.667     0.520     0.584        50
+        thai      0.718     0.718     0.718        78
+  vietnamese      0.727     0.390     0.508        41
+
+    accuracy                          0.741      2000
+   macro avg      0.693     0.613     0.642      2000
+weighted avg      0.741     0.741     0.736      2000
